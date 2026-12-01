@@ -10,7 +10,7 @@
     "test": "jest --config jest.config.json"
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "^0.124.0",
+    "@anthropic-ai/sdk": "^1.14.0",
     "@anthropic-ai/vertex-sdk": "^0.19.7",
     "express": "^5.3.0"
   },
